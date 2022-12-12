@@ -76,6 +76,10 @@
   - get(key)
   - remove(key)
 
+- [ ] Implement:
+  - binary search (on sorted array of integers)
+  - binary search using recursion
+
 - [ ] Chapter 5 Cracking Coding interview
 - [ ] Chapter 6 Cracking Coding interview
 
