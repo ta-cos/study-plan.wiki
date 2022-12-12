@@ -1,13 +1,12 @@
 # Study Plan - 24 weeks
 
-- [CS Study Guide](https://github.com/jwasham/coding-interview-university)
-- [System Design](https://github.com/donnemartin/system-design-primer)
+## This Study Plan was built in tandem with [Coding Interview University](https://github.com/jwasham/coding-interview-university)
 
-## All weeks require at least 2 DS&A problems to be solved daily and pushed to this repo
-- Weeks 1-8, 2 easy problems
-- Weeks 9-14, 1 easy 1 medium problem
-- Weeks 15-18, 2 medium problems
-- Weeks 19-24, 1 medium, 1 hard problem
+## All weeks require at least 2 DS&A problems to be solved DAILY and pushed up to dsa-prac-python repo
+- Weeks 1-6, 2 easy problems
+- Weeks 7-14, 1 easy 1 medium problem
+- Weeks 15-20, 2 medium problems
+- Weeks 21-24, 1 medium, 1 hard problem
 - Problems are to be solved on paper or whiteboard FIRST, sample tests and then coded and pushed to the repo
 
 ## DS&A - options
@@ -196,23 +195,110 @@
 - [ ] [AAO Recursion](https://open.appacademy.io/learn/full-stack-online/data-structures-and-algorithms/course-installations)
 - [ ] [AAO Dynamic Memorization](https://open.appacademy.io/learn/full-stack-online/data-structures-and-algorithms/memoization-notes)
 - [ ] [AAO Dynamic Tabulation](https://open.appacademy.io/learn/full-stack-online/data-structures-and-algorithms/tabulation-notes)
+- [ ] [NYU - Intro to DP](https://www.youtube.com/watch?v=wAA0AMfcJHQ&list=PLOtl7M3yp-DX6ic0HGT0PUX_wiNmkWkXx&index=18)
+- [ ] [NYU - Edit Distance 1](https://www.youtube.com/watch?v=T3A4jlHlhtA&list=PLOtl7M3yp-DX6ic0HGT0PUX_wiNmkWkXx&index=19)
+- [ ] [NYU - Edit Distance 2](https://www.youtube.com/watch?v=iPnPVcZmRbE&list=PLOtl7M3yp-DX6ic0HGT0PUX_wiNmkWkXx&index=20)
+- [ ] [NYU - DP](https://www.youtube.com/watch?v=2xPE4Wq8coQ&list=PLOtl7M3yp-DX6ic0HGT0PUX_wiNmkWkXx&index=21)
+- [ ] [NYU - DP and Review](https://www.youtube.com/watch?v=Yh3RzqQGsyI&list=PLOtl7M3yp-DX6ic0HGT0PUX_wiNmkWkXx&index=22)
+- [ ] [Yale - DP](http://www.cs.yale.edu/homes/aspnes/classes/223/notes.html#dynamicProgramming)
+- [ ] [DP Problems](https://www.youtube.com/playlist?list=PLrmLmBdmIlpsHaNTPP_jHHDx_os9ItYXr)
+
 - [ ] Chapter 13 Cracking Coding interview
 - [ ] Chapter 14 Cracking Coding interview
 
 ## Weeks 15-16 Design Patterns
+- [ ] [Quick UML Review](https://www.youtube.com/watch?v=3cmzqZzwNDM&list=PLGLfVvz_LVvQ5G-LdJ8RLqe-ndo7QITYc&index=3)
+- [ ] Learn these Patterns:
+  - [ ] strategy
+  - [ ] singleton
+  - [ ] adapter
+  - [ ] prototype
+  - [ ] decorator
+  - [ ] visitor
+  - [ ] factory, abstract factory
+  - [ ] facade
+  - [ ] observer
+  - [ ] proxy
+  - [ ] delegate
+  - [ ] command
+  - [ ] state
+  - [ ] memento
+  - [ ] iterator
+  - [ ] composite
+  - [ ] flyweight
+- [ ] [General Videos List](https://www.youtube.com/playlist?list=PLF206E906175C7E07)
+- [ ] Book: [Head First Design Patterns](https://www.amazon.com/Head-First-Design-Patterns-Freeman/dp/0596007124)
+- [ ] Reference 101 Design Patterns
+
 - [ ] Chapter 15 Cracking Coding interview
 - [ ] Chapter 16 Cracking Coding interview
 
-## Weeks 17-18 Caches, Processing, and Threads
+## Weeks 17-18 Caches, Processing, Concurrency, and Threads
+- [ ] LRU Cache
+  - [ ] [Magic of LRU Cache](https://www.youtube.com/watch?v=R5ON3iwx78M)
+  - [ ] [Implementing LRU](https://www.youtube.com/watch?v=bq6N7Ym81iI)
+  - [ ] [LeetCode (C++)](https://www.youtube.com/watch?v=8-FZRAjR7qU)
+- [ ] CPU cache
+  - [ ] [Memory Hierarchy](https://www.youtube.com/watch?v=vjYF_fAZI5E&list=PLrRW1w6CGAcXbMtDFj205vALOGmiRc82-&index=24)
+  - [ ] [Cache Issues](https://www.youtube.com/watch?v=ajgC3-pyGlk&index=25&list=PLrRW1w6CGAcXbMtDFj205vALOGmiRc82-)
+
+- [ ] Concurrency in Python
+  - [ ] [Threads](https://www.youtube.com/playlist?list=PL1H1sBF1VAKVMONJWJkmUh6_p8g4F2oy1)
+  - [ ] [Python Threads](https://www.youtube.com/watch?v=Bs7vPNbB9JM)
+  - [ ] [Understanding Python GIL](https://www.youtube.com/watch?v=Obt-vMVdM8s)
+    - [Reference](http://www.dabeaz.com/GIL)
+  - [ ] [Python Concurrency Ground - Up](https://www.youtube.com/watch?v=MCs5OvhV9S4)
+  - [ ] [Keynote - David Beazley](https://www.youtube.com/watch?v=ZzfHjytDceU)
+  - [ ] [Mutex Python](https://www.youtube.com/watch?v=0zaPs8OtyKY)
 - [ ] Chapter 17 Cracking Coding interview
 
 ## Weeks 19-20 Testing, Unicode, Tries, Networking
+- [ ] [Stanford Real World Use Case](https://www.youtube.com/watch?v=TJ8SkcUSdbU)
+- [ ] [MIT Adv DS (about halfway through obscure)](https://www.youtube.com/watch?v=NinWEPPrkDQ&index=16&list=PLUl4u3cNGP61hsJNdULdudlRL493b-XZf)
 - [ ] [AAO Tries](https://open.appacademy.io/learn/full-stack-online/data-structures-and-algorithms/tries-notes)
 
-## Weeks 21-22 Final Review, and touch up
+- [ ] [Agile Software Testing - James Beach](https://www.youtube.com/watch?v=SAhJf36_u5U)
+- [ ] [Open Lecture Software Testing](https://www.youtube.com/watch?v=ILkT_HV9DVU)
+- [ ] [TDD - That's not what we meant](https://vimeo.com/83960706)
+  - [Slides](http://gotocon.com/dl/goto-berlin-2013/slides/SteveFreeman_TestDrivenDevelopmentThatsNotWhatWeMeant.pdf)
+- [ ] Dependency Injection
+  - [ ] [Overview](https://www.youtube.com/watch?v=IKD2-MAkXyQ)
+  - [ ] [Tao of Testing](http://jasonpolites.github.io/tao-of-testing/ch3-1.1.html)
+- [ ] [How to Write Tests](http://jasonpolites.github.io/tao-of-testing/ch4-1.1.html)
+- [ ] [Min knowledge of Unicode](http://www.joelonsoftware.com/articles/Unicode.html)
+- [ ] [Min Knowledge of Encoding](http://kunststube.net/encoding/)
+- [ ] [Big and Little Endian](https://web.archive.org/web/20180107141940/http://www.cs.umd.edu:80/class/sum2003/cmsc311/Notes/Data/endian.html)
+- [ ] [Big vs Little Endian](https://www.youtube.com/watch?v=JrNF0KRAlyo)
+- [ ] [Big and Little Endian Inside/Out](https://www.youtube.com/watch?v=oBSuXP-1Tc0)
+
+## Weeks 21-22 Networking / Final Review
+- [ ] [Khan Academy](https://www.khanacademy.org/computing/code-org/computers-and-the-internet)
+- [ ] [UDP and TCP](https://www.youtube.com/watch?v=Vdc8TCESIg8)
+- [ ] [TCP/IP and OSI Model](https://www.youtube.com/watch?v=e5DEVa9eSN0)
+- [ ] [Packet Transmission](https://www.youtube.com/watch?v=nomyRJehhnM)
+- [ ] [HTTP](https://www.youtube.com/watch?v=WGJrLqtX7As)
+- [ ] [SSL and HTTPS](https://www.youtube.com/watch?v=S2iBR2ZlZf0)
+- [ ] [SSL/TLS](https://www.youtube.com/watch?v=Rp3iZUvXWlM)
+- [ ] [HTTP 2.0](https://www.youtube.com/watch?v=E9FxNzv1Tr8)
+- [ ] [21 Video Series](https://www.youtube.com/playlist?list=PLEbnTDJUr_IegfoqO4iPnPYQui46QqT0j)
+- [ ] [Subnetting Demistified](https://www.youtube.com/watch?v=t5xYI0jzOf4)
+- [ ] [Socket Programming](https://www.youtube.com/watch?v=G75vN2mnJeQ)
+- [ ] [Python Sockets](https://www.youtube.com/watch?v=YwWfKitB8aA)
+
+- [ ] [Review Short Series of Vids 1](https://www.youtube.com/watch?v=r4r1DZcx1cM&list=PLmVb1OknmNJuC5POdcDv5oCS7_OUkDgpj&index=22)
+- [ ] [Review: Short Series of Vids](https://www.youtube.com/channel/UCzDJwLWoYCUQowF_nG3m5OQ)
+- [ ] [Review: Algos 1](https://www.coursera.org/learn/algorithms-part1)
+- [ ] [Review: Algos 2](https://www.coursera.org/learn/algorithms-part2)
+- [ ] [Grokking Behavioral Interview](https://www.educative.io/courses/grokking-the-behavioral-interview)
+- [ ] [Python Paid Course](https://www.udemy.com/python-for-data-structures-algorithms-and-interviews/)
 
 ## Weeks 23-24 Interview Process and Interview Prep
 - [Mock Interviews](http://www.gainlo.co/#!/)
+- [ ] [How to Pass the Tech Interview](https://davidbyttow.medium.com/how-to-pass-the-engineering-interview-in-2021-45f1b389a1)
+- [ ] [How to Get a Job at the Big 4](https://www.youtube.com/watch?v=YJZCUhxNCv8)
+- [ ] [How to get a Job at the Big 4 follow-up](https://www.youtube.com/watch?v=6790FVXWBw8&feature=youtu.be)
+- [ ] [Cracking the Coding Interview 1](https://www.youtube.com/watch?v=rEJzOhC5ZtQ)
+- [ ] [Cracking the Coding Interview 2](https://www.youtube.com/watch?v=aClxtDcdpsQ)
 
 Think of about 20 interview questions you'll get, along with the lines of the items below. Have at least one answer for each. Have a story, not just data, about something you accomplished.
 
@@ -244,3 +330,7 @@ Think of about 20 interview questions you'll get, along with the lines of the it
 - What do you like about it?
 - What is the work life like?
 - How is the work/life balance?
+
+
+Begin to build out and map a plan for future development:
+- [System Design](https://github.com/donnemartin/system-design-primer)
