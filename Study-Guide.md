@@ -40,7 +40,7 @@
 
 - Deep Dive into Python Lists
   - [ ] [Deep Dive 1](https://towardsdatascience.com/everything-you-need-to-know-about-lists-in-python-a503b1461c8f) (Reading)
-  - [ ] Algo Expert Lists videos
+  - [x] Algo Expert Lists videos
   - [ ] Easy Problem Lists DS&A
   - [ ] Easy Problem Lists DS&A
   
