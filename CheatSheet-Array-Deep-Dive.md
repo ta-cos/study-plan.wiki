@@ -1,0 +1,26 @@
+# Lists/Array
+- Static Array
+  - example [1,2,3] OS creates [1,2,3]
+  - Arrays with a set length and amount of memory allocated
+  - (get) lookup value by index - array[2] - O(1) time/space
+  - (set) overwrite the value of index - array[2] = 5 - O(1) time/space
+  - (init) create array/lists - O(n) time/space
+  - (traverse) not doing anything else O(n) time O(1) space
+    - .map(), .filter(), .reduce(), forEach() - space will vary
+  - (copy) duplicate array O(n) time/space
+  - (insert) O(n) time, O(1) space
+  - (pop) remove value at the end of O(1) space-time
+  - (pop) middle or beginning 0(n) space/time 
+- Dynamic Array
+  - Array that can resize, this speeds up insert at the END of the array
+  - OS will allocate twice = (language specific) the amount of memory as needed
+  - example [1,2,3] the OS creates [1,2,3,_,_,_]
+  - Amortized Analysis is looking at O(n) and O(1) operations to decide the time complexity
+  - keep in mind that optimization could take a hit due to some O(n) insertions 
+  - (insert) at the end O(1) time O(1) space, mathematically insert is O(2n)
+  - (insert) all others O(n)
+  - (pop) remove value at the end of O(1) space-time
+  - (pop) middle or beginning 0(n) space/time
+- General Topics 
+  - We will sometimes pretend that an array is a queue and we can pop an element from the queue as O(1) and this will let us implement our solution easier. 
+  - If we do something on half of an array, we are still at O(n) time because it would be expressed as O(0.5*n), simplified to O(n).
