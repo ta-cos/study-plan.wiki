@@ -41,8 +41,11 @@
 - Deep Dive into Python Lists
   - [ ] [Deep Dive 1](https://towardsdatascience.com/everything-you-need-to-know-about-lists-in-python-a503b1461c8f) (Reading)
   - [x] Algo Expert Lists videos
-  - [ ] Easy Problem Lists DS&A
-  - [ ] Easy Problem Lists DS&A
+  - [x] Easy Problem Day 1
+  - [ ] Easy Problem Day 2
+  - [ ] Easy Problem Day 3
+  - [ ] Easy Problem Day 4
+  - [ ] Easy Problem Day 5
   
 - [ ] Chapter 1 Cracking Coding interview (Arrays & Strings)
 - [ ] Cracking the Coding Interview Big O
