@@ -2,11 +2,12 @@
 
 ## This Study Plan was built following [Coding Interview University](https://github.com/jwasham/coding-interview-university)
 
-## All weeks require at least 2 DS&A problems to be solved DAILY and pushed up to [DSA](https://github.com/ta-cos/dsa-prac-python) repo
-- Weeks 1-6, 2 easy problems
-- Weeks 7-14, 1 easy 1 medium problem
-- Weeks 15-20, 2 medium problems
-- Weeks 21-24, 1 medium, 1 hard problem
+## All weeks require at least 3 DS&A problems to be solved DAILY and pushed up to [DSA](https://github.com/ta-cos/dsa-prac-python) repo
+- Weeks 1-6, 3 easy problems
+- Weeks 7-14, 2 easy 1 medium problem
+- Weeks 15-20, 1 easy 2 medium problems
+- Weeks 21-24, 2 medium, 1 hard problem
+- Extra time 1 easy, 1 medium, 1 hard problem
 - Problems are to be solved on paper or whiteboard FIRST, sample tests and then coded and pushed to the repo
 
 ## DS&A - options
