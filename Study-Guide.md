@@ -14,10 +14,10 @@
 - [Whiteboard](https://www.hiredintech.com/algorithm-design/)
 - [Leet Code Solutions](https://www.youtube.com/playlist?list=PLU_sdQYzUj2keVENTP0a5rdykRSgg9Wp-)
 - [AlgoEpert](https://www.algoexpert.io/product?r=ads&gclid=CjwKCAiAv9ucBhBXEiwA6N8nYOPwROfya9KhSZTPQfnPPqPGN7-4O2_Oja71WB88iNihdezWcnOfdhoCG7kQAvD_BwE) 160 Qs 
-- Cracking the coding interview 189 Qs
+- Cracking the coding interview (version 6) 189 Qs
 
 ## Books:
-- Cracking the coding Interview
+- Cracking the coding Interview (Version 6)
 - [DS&A in Python](https://www.amazon.com/Structures-Algorithms-Python-Michael-Goodrich/dp/1118290275/)
 
 ## Interview Prep 
