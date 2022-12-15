@@ -17,6 +17,7 @@
 - [AlgoEpert](https://www.algoexpert.io/product?r=ads&gclid=CjwKCAiAv9ucBhBXEiwA6N8nYOPwROfya9KhSZTPQfnPPqPGN7-4O2_Oja71WB88iNihdezWcnOfdhoCG7kQAvD_BwE)
 - [Grokking](- [Grokking](https://designgurus.org/course/grokking-the-coding-interview))
 - Cracking the coding interview (version 6)
+- [Structy (because Alvin)](https://www.structy.net/?utm_term=&utm_campaign=Product&utm_source=adwords&utm_medium=ppc&hsa_acc=8376402703&hsa_cam=16810651197&hsa_grp=137896889037&hsa_ad=604730646898&hsa_src=g&hsa_tgt=dsa-1674376117602&hsa_kw=&hsa_mt=&hsa_net=adwords&hsa_ver=3&gclid=Cj0KCQiAqOucBhDrARIsAPCQL1Z2U7JCY6vS1AI3T4zPOBJzur9LbOYiR6tejggErY5StCZf72Mrc0waAqZLEALw_wcB)
 
 
 ## SRE Course
