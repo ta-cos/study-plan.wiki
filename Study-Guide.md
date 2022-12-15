@@ -16,9 +16,15 @@
 - [AlgoEpert](https://www.algoexpert.io/product?r=ads&gclid=CjwKCAiAv9ucBhBXEiwA6N8nYOPwROfya9KhSZTPQfnPPqPGN7-4O2_Oja71WB88iNihdezWcnOfdhoCG7kQAvD_BwE) 160 Qs 
 - Cracking the coding interview (version 6) 189 Qs
 
+## SRE Course
+- [Google SRE](https://www.coursera.org/learn/site-reliability-engineering-slos/lecture/DwUts/course-structure)
+
 ## Books:
 - Cracking the coding Interview (Version 6)
 - [DS&A in Python](https://www.amazon.com/Structures-Algorithms-Python-Michael-Goodrich/dp/1118290275/)
+- [SRE: How Google Does It](https://www.amazon.com/Site-Reliability-Engineering-Production-Systems/dp/B08VKWBJFS/ref=sr_1_3?crid=3B5WZF64PG1BX&keywords=Sre+google&qid=1671059745&sprefix=sre%2520google%2Caps%2C93&sr=8-3)
+- [The SRE Workbook](https://www.amazon.com/Site-Reliability-Workbook-Practical-Implement/dp/1492029505/ref=sr_1_1?crid=1O8FGGG2EC0GK&keywords=the+site+reliability+workbook&qid=1671059859&sprefix=the+site+reliability+workbook%2Caps%2C100&sr=8-1)
+- [Seeking SRE](https://www.amazon.com/Seeking-SRE-Conversations-Running-Production/dp/1491978864/ref=sr_1_1?crid=1AJLO90FWWRJA&keywords=seeking+sre&qid=1671059887&sprefix=seeking+sre%2Caps%2C110&sr=8-1)
 
 ## Interview Prep 
 - [Interviews in Python](https://www.amazon.com/Elements-Programming-Interviews-Python-Insiders/dp/1537713949/)
