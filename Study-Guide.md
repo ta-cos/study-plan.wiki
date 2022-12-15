@@ -1,4 +1,4 @@
-# Study Plan - 24 weeks
+# Study Plan - 24 weeks (go at your own pace)
 
 ## This Study Plan was built following [Coding Interview University](https://github.com/jwasham/coding-interview-university)
 
@@ -12,9 +12,12 @@
 
 ## DS&A - options
 - [Whiteboard](https://www.hiredintech.com/algorithm-design/)
+- [Leet Code](https://leetcode.com/)
 - [Leet Code Solutions](https://www.youtube.com/playlist?list=PLU_sdQYzUj2keVENTP0a5rdykRSgg9Wp-)
-- [AlgoEpert](https://www.algoexpert.io/product?r=ads&gclid=CjwKCAiAv9ucBhBXEiwA6N8nYOPwROfya9KhSZTPQfnPPqPGN7-4O2_Oja71WB88iNihdezWcnOfdhoCG7kQAvD_BwE) 160 Qs 
-- Cracking the coding interview (version 6) 189 Qs
+- [AlgoEpert](https://www.algoexpert.io/product?r=ads&gclid=CjwKCAiAv9ucBhBXEiwA6N8nYOPwROfya9KhSZTPQfnPPqPGN7-4O2_Oja71WB88iNihdezWcnOfdhoCG7kQAvD_BwE)
+- [Grokking](- [Grokking](https://designgurus.org/course/grokking-the-coding-interview))
+- Cracking the coding interview (version 6)
+
 
 ## SRE Course
 - [Google SRE](https://www.coursera.org/learn/site-reliability-engineering-slos/lecture/DwUts/course-structure)
@@ -48,7 +51,7 @@
   - [ ] [Deep Dive 1](https://towardsdatascience.com/everything-you-need-to-know-about-lists-in-python-a503b1461c8f) (Reading)
   - [x] Algo Expert Lists videos
   - [x] Easy Problem Day 1
-  - [ ] Easy Problem Day 2
+  - [x] Easy Problem Day 2
   - [ ] Easy Problem Day 3
   - [ ] Easy Problem Day 4
   - [ ] Easy Problem Day 5
