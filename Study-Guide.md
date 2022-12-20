@@ -46,7 +46,7 @@
 
 - [x] [AAO Big O](https://open.appacademy.io/learn/full-stack-online/data-structures-and-algorithms/constant--linear--logarithmic-math-behavior)
 
-- [ ] [AAO Recursion](https://open.appacademy.io/learn/full-stack-online/data-str)
+- [x] [AAO Recursion](https://open.appacademy.io/learn/full-stack-online/data-str)
 - [ ] [Stanford - Recursion 1](https://www.youtube.com/watch?v=gl3emqCuueQ&list=PLFE6E58F856038C69&index=8)
 - [ ] [Stanford - Recursion 2](https://www.youtube.com/watch?v=uFJhEPrbycQ&list=PLFE6E58F856038C69&index=9)
 - [ ] [Stanford - Recursion 3](https://www.youtube.com/watch?v=NdF1QDTRkck&index=10&list=PLFE6E58F856038C69)
