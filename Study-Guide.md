@@ -35,13 +35,13 @@
 
 # The Plan 
 ## Weeks 1-2 Basic Python, Big O, Deep Dive Lists, Recursion, MERN Stack
-- [ ] Complete AAO Python [Week 1](https://open.appacademy.io/learn/js-py---may-2022-cohort-1-online/week-17---intro-to-python/objectives-for-the-week)
-- [ ] [AAO MERN Stack](https://open.appacademy.io/learn/full-stack-online/mern-stack-curriculum/online-course-guidelines)
+- [x] Complete AAO Python [Week 1](https://open.appacademy.io/learn/js-py---may-2022-cohort-1-online/week-17---intro-to-python/objectives-for-the-week)
+- [x] [AAO MERN Stack](https://open.appacademy.io/learn/full-stack-online/mern-stack-curriculum/online-course-guidelines)
 
 
-- [ ] [Harvard Big O](https://www.youtube.com/watch?v=iOq5kSKqeR4)
-- [ ] [Berkley Big O](https://archive.org/details/ucberkeley_webcast_VIS4YDpuP98)
-- [ ] [Top Coder 1](https://www.topcoder.com/thrive/articles/Computational%20Complexity%20part%20one)
+- [x] [Harvard Big O](https://www.youtube.com/watch?v=iOq5kSKqeR4)
+- [x] [Berkley Big O](https://archive.org/details/ucberkeley_webcast_VIS4YDpuP98)
+- [x] [Top Coder 1](https://www.topcoder.com/thrive/articles/Computational%20Complexity%20part%20one)
 - [ ] [Top Coder 2](https://www.topcoder.com/thrive/articles/Computational%20Complexity%20part%20two)
 
 - [ ] [AAO Recursion](https://open.appacademy.io/learn/full-stack-online/data-structures-and-algorithms/constant--linear--logarithmic-math-behavior)
@@ -53,14 +53,10 @@
 - Deep Dive into Python Lists
   - [ ] [Deep Dive 1](https://towardsdatascience.com/everything-you-need-to-know-about-lists-in-python-a503b1461c8f) (Reading)
   - [x] Algo Expert Lists videos
-  - [x] Easy Problem Day 1
-  - [x] Easy Problem Day 2
-  - [ ] Easy Problem Day 3
-  - [ ] Easy Problem Day 4
-  - [ ] Easy Problem Day 5
+  - [x] Easy Array Problems AlgoExpert
   
-- [ ] Chapter 1 Cracking Coding interview (Arrays & Strings)
-- [ ] Cracking the Coding Interview Big O
+- [x] Chapter 1 Cracking Coding interview (Arrays & Strings)
+- [x] Cracking the Coding Interview Big O
 
 - [ ] Project
   - [ ] Create Front End (React) Pomodoro Timer
